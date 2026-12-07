@@ -29,7 +29,7 @@ const CONFIG = {
   SEND_EMAIL: true,
 
   // Optional: Gemini model used when GEMINI_API_KEY is configured in Script Properties
-  GEMINI_MODEL: 'gemini-2.5-flash',
+  GEMINI_MODEL: 'gemini-3.8-flash',
 };
 
 /**
