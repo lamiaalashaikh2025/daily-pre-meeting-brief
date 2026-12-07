@@ -48,7 +48,7 @@ In Apps Script, go to **Project Settings → Script Properties** and add either 
 
 | Property Name | Purpose | Required? |
 | :--- | :--- | :--- |
-| `GEMINI_API_KEY` | Enables AI-generated prep summaries and action item extraction using Gemini (`gemini-2.5-flash`). Without it, the script uses a built-in rule-based fallback. | Optional |
+| `GEMINI_API_KEY` | Enables AI-generated prep summaries and action item extraction using Gemini (`gemini-3.8-flash`). Without it, the script uses a built-in rule-based fallback. | Optional |
 | `CHAT_WEBHOOK_URL` | Also posts a compact summary of your daily brief to a Google Chat space webhook. | Optional |
 
 ---
