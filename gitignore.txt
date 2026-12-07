@@ -1,0 +1,13 @@
+# Apps Script clasp config (contains personal scriptId)
+.clasp.json
+
+# Local environment & secrets
+.env
+.env.*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
