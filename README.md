@@ -4,7 +4,7 @@ Walk into every customer meeting **100% prepared** — without spending your mor
 
 ## The Story
 
-Customer-facing teams routinely have packed calendars — often **4 to 5 lengthy customer meetings in a single day**. Switching context between accounts every 45 minutes makes it easy to miss a recent email reply, forget an open action item, or scramble for the right slide deck or sizing spreadsheet five minutes before a call starts.
+Customer-facing teams routinely have packed calendars — with ** lengthy customer meetings in a single day**. Switching context between accounts every 45 minutes makes it easy to miss a recent email reply, forget an open action item, or scramble for the right slide deck or sizing spreadsheet five minutes before a call starts.
 
 **Daily Pre-Meeting Brief** solves this with a lightweight, zero-server **Google Apps Script** that runs every morning before your day starts. For every meeting on your calendar, it automatically pulls together:
 
